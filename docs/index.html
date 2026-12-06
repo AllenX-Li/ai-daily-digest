@@ -47,47 +47,47 @@
   </div>
   <hr>
   <div class="content">
-<h1>📰 Dec 5, 2026</h1>
+<h1>📰 Dec 6, 2026</h1>
 
 <blockquote>来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15</blockquote>
 
 <h2>📝 今日看点</h2>
 
-<p>今日技术圈的核心议题围绕后量子密码学（PQC）的转型与焦虑展开，科技巨头联手推动标准迁移的同时，关于加密算法失效的传闻与舆论操纵引发了广泛争议。AI 领域正从单纯的技术演进转向深度治理，加州新法案赋予用户绕过机器人的权利，而英伟达 CEO 在国会遭遇的质询则揭示了 AI 产业背后的政治博弈。此外，针对 AI 推理机制的深度剖析与底层框架的性能陷阱，也反映出开发者对技术细节掌控力的持续追求。</p>
+<p>今日技术圈的核心焦点在于传统密码学体系面临的底层安全挑战，OpenAI与Anthropic的最新研究及关于椭圆曲线加密强度削弱的传闻，正加速行业向后量子加密时代的迁移。与此同时，AI治理与监管力度显著升级，不仅加州立法保障消费者绕过机器人的权利，英伟达也因利益冲突问题深陷国会质询。在工程实践上，Python生态正借助WebAssembly技术持续拓宽应用边界，而AI驱动的数据分析工具也正变得更加成熟与易用。</p>
 
 <hr>
 
 <h2>🏆 今日必读</h2>
 
-<p>🥇 <strong>关于向后量子密码学过渡的联合声明</strong></p>
+<p>🥇 <strong>OpenAI 与 Anthropic 关于密码学进展的联合声明</strong></p>
 
-<p><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">Joint Statement on Transition to Post-Quantum Cryptography</a> — daringfireball.net · 1 天前 · 🔒 安全</p>
+<p><a href="https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/">Quoting Joint statement from OpenAI and Anthropic</a> — simonwillison.net · 21 小时前 · 🔒 安全</p>
 
-<blockquote>面对量子计算对现有加密体系的潜在威胁，亚马逊、谷歌、苹果及 OpenAI 等科技巨头联合发布声明，敦促各组织尽快迁移至 NIST 发布的后量子密码学（PQC）标准。现有的 RSA 和 ECC 加密算法在未来量子计算机面前将变得脆弱，必须加速实施抗量子算法以保护互联网安全。这些公司承诺将协助政府和企业在全网范围内落地这一技术变革，涵盖云服务、操作系统和通信协议。此举标志着科技行业正式达成共识，将 PQC 迁移视为维护国家安全和数据隐私的紧迫任务。</blockquote>
+<blockquote>OpenAI 和 Anthropic 的研究人员在测试未发布模型时，分别发现了保护互联网的部分加密算法存在数学层面的固有弱点。这些漏洞并非由 AI 攻击产生，而是长期存在于底层数学原理中，但目前不构成直接的公众威胁。该发现不影响 NIST 的后量子加密标准，两家公司强调将支持向更安全的加密协议过渡。这一联合声明旨在提高透明度，并呼吁行业加快基础设施的现代化升级。两家公司表示将继续与政府和安全机构合作，确保加密技术的稳健性。</blockquote>
 
-<p>💡 <strong>为什么值得读</strong>: 了解全球科技巨头在应对量子计算安全威胁方面的统一行动纲领与技术路线图。</p>
+<p>💡 <strong>为什么值得读</strong>: 揭示了 AI 巨头在基础密码学安全性研究中的最新发现及其对互联网安全架构的影响。</p>
 
-<p>🏷️ cryptography, PQC, NIST</p>
+<p>🏷️ cryptography, AI research, security</p>
 
-<p>🥈 <strong>AI 数学能力并非依赖暴力破解</strong></p>
+<p>🥈 <strong>密码学传闻正变得愈发具体</strong></p>
 
-<p><a href="https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/">AI mathematics does not rely on brute force</a> — seangoedecke.com · 1 天前 · 🤖 AI / ML</p>
+<p><a href="https://www.johndcook.com/blog/2026/12/05/dlp-attack/">Cryptography rumors are getting more specific</a> — johndcook.com · 1 天前 · 🔒 安全</p>
 
-<blockquote>针对“AI 创意和数学推理仅靠暴力生成数百万候选项再筛选”的普遍误解，本文深入探讨了 AI 解决复杂数学问题的真实机制。像 OpenAI o1 这样的模型并非盲目尝试，而是通过复杂的搜索算法和启发式评估来有效缩小搜索空间。这种机制更接近于人类数学家的思维过程，即在逻辑树中进行有目的的探索，而非单纯依靠算力堆砌。AI 的进步本质上源于对搜索效率的优化和对数学结构的深层理解，而非简单的计算暴力。</blockquote>
+<blockquote>关于加密算法被攻破的传闻正变得越来越具体，从最初模糊的“加密已死”演变为针对 RSA 和 ECC 的特定攻击。目前的猜测集中在一种新算法上，该算法据称能显著降低 N 位椭圆曲线加密（ECC）的安全强度。虽然具体细节尚未公开，但这种从泛泛而谈到具体算法参数的转变引起了密码学界的关注。文章分析了这种传闻的演变过程及其在技术社区中的可信度变化。作者指出，这种针对特定数学属性的讨论比之前的恐慌性言论更具参考价值。</blockquote>
 
-<p>💡 <strong>为什么值得读</strong>: 澄清关于大模型推理能力的常见误区，深入理解 AI 解决逻辑问题的底层逻辑。</p>
+<p>💡 <strong>为什么值得读</strong>: 追踪当前密码学界最受关注的安全性传闻，帮助读者理解加密技术面临的潜在风险。</p>
 
-<p>🏷️ AI, mathematics, reasoning</p>
+<p>🏷️ cryptography, RSA, ECC, security</p>
 
-<p>🥉 <strong>加州法律赋予用户绕过客服聊天机器人的权利</strong></p>
+<p>🥉 <strong>Goldilocks 与椭圆曲线密码学</strong></p>
 
-<p><a href="https://pluralistic.net/2026/12/05/thank-you-come-again/">Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)</a> — pluralistic.net · 1 小时前 · 🤖 AI / ML</p>
+<p><a href="https://www.johndcook.com/blog/2026/12/06/ed448/">Goldilocks and Elliptic Curve Cryptography</a> — johndcook.com · 1 小时前 · 🔒 安全</p>
 
-<blockquote>加利福尼亚州通过新法案，明确规定消费者在面对企业客服时有权绕过 AI 聊天机器人，直接要求人工服务。作者批评企业将 AI 客服作为降低成本、逃避责任的工具，往往导致用户在循环的自动回复中无法解决实际问题。文章指出，AI 在客服领域的滥用反映了企业对服务质量的漠视，而法律介入是保护消费者权益的必要手段。这一政策变动可能迫使科技公司重新评估自动化服务的边界，并提升人工支持的可获得性。</blockquote>
+<blockquote>长期以来，密码学界认为在 2^n 阶域上的椭圆曲线加密（ECC）能提供 n/2 位的安全强度，即等同于 n/2 位密钥的 AES。然而最新传闻指出，实际安全级别可能仅为 n/3 位，这将大幅削弱现有加密体系。受影响的包括 Ed448（又称 Goldilocks 曲线）等主流曲线，其安全性可能从 224 位降至约 150 位。如果该理论得到证实，现有的加密选型标准将面临重大调整。文章探讨了这一变化对当前互联网安全协议的潜在冲击。</blockquote>
 
-<p>💡 <strong>为什么值得读</strong>: 关注 AI 自动化趋势下的消费者权益保护法律先例及其对企业服务模式的深远影响。</p>
+<p>💡 <strong>为什么值得读</strong>: 深入探讨了 ECC 安全强度可能存在的理论缩水，对加密算法选型具有重要参考价值。</p>
 
-<p>🏷️ AI, regulation, chatbot</p>
+<p>🏷️ cryptography, ECC, security, mathematics</p>
 
 <hr>
 
@@ -95,7 +95,7 @@
 
 <p>| 扫描源 | 抓取文章 | 时间范围 | 精选 |</p>
 <p>|:---:|:---:|:---:|:---:|</p>
-<p>| 81/92 | 2465 篇 → 27 篇 | 48h | <strong>15 篇</strong> |</p>
+<p>| 86/92 | 2583 篇 → 24 篇 | 48h | <strong>15 篇</strong> |</p>
 
 <h3>分类分布</h3>
 
@@ -103,10 +103,11 @@
 <p>pie showData</p>
 <p>    title "文章分类分布"</p>
 <p>    "🔒 安全" : 4</p>
-<p>    "🤖 AI / ML" : 4</p>
+<p>    "🤖 AI / ML" : 3</p>
+<p>    "⚙️ 工程" : 3</p>
 <p>    "🛠 工具 / 开源" : 3</p>
-<p>    "💡 观点 / 杂谈" : 2</p>
-<p>    "⚙️ 工程" : 2</p>
+<p>    "💡 观点 / 杂谈" : 1</p>
+<p>    "📝 其他" : 1</p>
 <p>```</p>
 
 <h3>高频关键词</h3>
@@ -114,200 +115,202 @@
 <p>```mermaid</p>
 <p>xychart-beta horizontal</p>
 <p>    title "高频关键词"</p>
-<p>    x-axis ["cryptography", "ai", "regulation", "encryption", "python", "pqc", "nist", "mathematics", "reasoning", "chatbot", "rsa", "quantum computing"]</p>
+<p>    x-axis ["cryptography", "security", "python", "ecc", "sqlite", "ai research", "rsa", "mathematics", "pytorch", "deep learning", "debugging", "amp"]</p>
 <p>    y-axis "出现次数" 0 --&gt; 6</p>
-<p>    bar [4, 3, 3, 3, 2, 1, 1, 1, 1, 1, 1, 1]</p>
+<p>    bar [4, 3, 3, 2, 2, 1, 1, 1, 1, 1, 1, 1]</p>
 <p>```</p>
 
 <p>&lt;details&gt;</p>
 <p>&lt;summary&gt;📈 纯文本关键词图（终端友好）&lt;/summary&gt;</p>
 
 <p>```</p>
-<p>cryptography │ ████████████████████ 4</p>
-<p>ai           │ ███████████████░░░░░ 3</p>
-<p>regulation   │ ███████████████░░░░░ 3</p>
-<p>encryption   │ ███████████████░░░░░ 3</p>
-<p>python       │ ██████████░░░░░░░░░░ 2</p>
-<p>pqc          │ █████░░░░░░░░░░░░░░░ 1</p>
-<p>nist         │ █████░░░░░░░░░░░░░░░ 1</p>
-<p>mathematics  │ █████░░░░░░░░░░░░░░░ 1</p>
-<p>reasoning    │ █████░░░░░░░░░░░░░░░ 1</p>
-<p>chatbot      │ █████░░░░░░░░░░░░░░░ 1</p>
+<p>cryptography  │ ████████████████████ 4</p>
+<p>security      │ ███████████████░░░░░ 3</p>
+<p>python        │ ███████████████░░░░░ 3</p>
+<p>ecc           │ ██████████░░░░░░░░░░ 2</p>
+<p>sqlite        │ ██████████░░░░░░░░░░ 2</p>
+<p>ai research   │ █████░░░░░░░░░░░░░░░ 1</p>
+<p>rsa           │ █████░░░░░░░░░░░░░░░ 1</p>
+<p>mathematics   │ █████░░░░░░░░░░░░░░░ 1</p>
+<p>pytorch       │ █████░░░░░░░░░░░░░░░ 1</p>
+<p>deep learning │ █████░░░░░░░░░░░░░░░ 1</p>
 <p>```</p>
 
 <p>&lt;/details&gt;</p>
 
 <h3>🏷️ 话题标签</h3>
 
-<p><strong>cryptography</strong>(4) · <strong>ai</strong>(3) · <strong>regulation</strong>(3) · encryption(3) · python(2) · pqc(1) · nist(1) · mathematics(1) · reasoning(1) · chatbot(1) · rsa(1) · quantum computing(1) · pytorch(1) · deep learning(1) · amp(1) · debugging(1) · webassembly(1) · sqlite(1) · nvidia(1) · post-quantum cryptography(1)</p>
+<p><strong>cryptography</strong>(4) · <strong>security</strong>(3) · <strong>python</strong>(3) · ecc(2) · sqlite(2) · ai research(1) · rsa(1) · mathematics(1) · pytorch(1) · deep learning(1) · debugging(1) · amp(1) · podcast(1) · software development(1) · webassembly(1) · nvidia(1) · ai policy(1) · regulation(1) · ai regulation(1) · chatbots(1)</p>
 
 <hr>
 
 <h2>🔒 安全</h2>
 
-<h3>1. 关于向后量子密码学过渡的联合声明</h3>
+<h3>1. OpenAI 与 Anthropic 关于密码学进展的联合声明</h3>
 
-<p><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">Joint Statement on Transition to Post-Quantum Cryptography</a> — <strong>daringfireball.net</strong> · 1 天前 · ⭐ 28/30</p>
+<p><a href="https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/">Quoting Joint statement from OpenAI and Anthropic</a> — <strong>simonwillison.net</strong> · 21 小时前 · ⭐ 28/30</p>
 
-<blockquote>面对量子计算对现有加密体系的潜在威胁，亚马逊、谷歌、苹果及 OpenAI 等科技巨头联合发布声明，敦促各组织尽快迁移至 NIST 发布的后量子密码学（PQC）标准。现有的 RSA 和 ECC 加密算法在未来量子计算机面前将变得脆弱，必须加速实施抗量子算法以保护互联网安全。这些公司承诺将协助政府和企业在全网范围内落地这一技术变革，涵盖云服务、操作系统和通信协议。此举标志着科技行业正式达成共识，将 PQC 迁移视为维护国家安全和数据隐私的紧迫任务。</blockquote>
+<blockquote>OpenAI 和 Anthropic 的研究人员在测试未发布模型时，分别发现了保护互联网的部分加密算法存在数学层面的固有弱点。这些漏洞并非由 AI 攻击产生，而是长期存在于底层数学原理中，但目前不构成直接的公众威胁。该发现不影响 NIST 的后量子加密标准，两家公司强调将支持向更安全的加密协议过渡。这一联合声明旨在提高透明度，并呼吁行业加快基础设施的现代化升级。两家公司表示将继续与政府和安全机构合作，确保加密技术的稳健性。</blockquote>
 
-<p>🏷️ cryptography, PQC, NIST</p>
-
-<hr>
-
-<h3>2. 密码学破解传闻正变得愈发具体</h3>
-
-<p><a href="https://www.johndcook.com/blog/2026/12/05/dlp-attack/">Cryptography rumors are getting more specific</a> — <strong>johndcook.com</strong> · 1 小时前 · ⭐ 26/30</p>
-
-<blockquote>近期关于加密算法被破解的传闻已从模糊的“加密已死”演变为更具技术细节的猜测，特别是针对离散对数问题（DLP）的攻击。传闻指出，一种新算法可能显著降低 N 位椭圆曲线加密（ECC）的安全性，使其在现有算力下变得脆弱。尽管这些说法尚未得到学术界正式证实，但其描述的攻击路径比以往的谣言更具技术可信度。作者分析了这些传闻对当前网络安全架构的潜在冲击，并提醒开发者关注加密标准的动态更新。这种针对特定位长和算法的攻击传闻，往往是密码学领域发生重大变革的前兆。</blockquote>
-
-<p>🏷️ cryptography, RSA, quantum computing, encryption</p>
+<p>🏷️ cryptography, AI research, security</p>
 
 <hr>
 
-<h3>3. 后量子加密密钥大小的可视化对比</h3>
+<h3>2. 密码学传闻正变得愈发具体</h3>
 
-<p><a href="https://www.johndcook.com/blog/2026/12/04/visualizing-post-quantum-key-sizes/">Visualizing post-quantum key sizes</a> — <strong>johndcook.com</strong> · 23 小时前 · ⭐ 24/30</p>
+<p><a href="https://www.johndcook.com/blog/2026/12/05/dlp-attack/">Cryptography rumors are getting more specific</a> — <strong>johndcook.com</strong> · 1 天前 · ⭐ 28/30</p>
 
-<blockquote>为了直观展示后量子密码学（PQC）与传统加密算法在存储开销上的巨大差异，作者利用 QR code 对不同密钥进行了可视化处理。对比显示，符合 NIST 标准的 ML-KEM-768 私钥体积远超现有的 RSA 或 ECC 密钥，甚至无法在标准尺寸的二维码中完整容纳。这种体积增长意味着现有的网络协议、证书存储和握手流程都必须进行大幅调整以适配更大的数据包。文章通过图像直观地传达了 PQC 迁移在工程实现上面临的物理挑战，特别是对带宽敏感型应用的影响。开发者必须为即将到来的“大密钥时代”做好系统重构的准备。</blockquote>
+<blockquote>关于加密算法被攻破的传闻正变得越来越具体，从最初模糊的“加密已死”演变为针对 RSA 和 ECC 的特定攻击。目前的猜测集中在一种新算法上，该算法据称能显著降低 N 位椭圆曲线加密（ECC）的安全强度。虽然具体细节尚未公开，但这种从泛泛而谈到具体算法参数的转变引起了密码学界的关注。文章分析了这种传闻的演变过程及其在技术社区中的可信度变化。作者指出，这种针对特定数学属性的讨论比之前的恐慌性言论更具参考价值。</blockquote>
 
-<p>🏷️ post-quantum cryptography, ML-KEM, encryption, visualization</p>
+<p>🏷️ cryptography, RSA, ECC, security</p>
 
 <hr>
 
-<h3>4. 我患上了“后量子忧郁症”</h3>
+<h3>3. Goldilocks 与椭圆曲线密码学</h3>
 
-<p><a href="https://blog.miguelgrinberg.com/post/i-have-post-quantum-depression">I Have Post-Quantum Depression</a> — <strong>miguelgrinberg.com</strong> · 1 天前 · ⭐ 24/30</p>
+<p><a href="https://www.johndcook.com/blog/2026/12/06/ed448/">Goldilocks and Elliptic Curve Cryptography</a> — <strong>johndcook.com</strong> · 1 小时前 · ⭐ 27/30</p>
 
-<blockquote>知名技术博主 Miguel Grinberg 对当前科技媒体和社交平台上关于“加密已死”的极端言论表示担忧。他批评 Anthropic 等公司通过操纵舆论叙事，利用公众对量子计算的恐惧来推销其安全方案。文章认为，虽然量子威胁确实存在，但目前的恐慌情绪被过度放大，导致行业在缺乏充分验证的情况下盲目跟风。作者呼吁开发者保持冷静，理性看待 PQC 迁移的节奏，不要被大公司的公关策略和市场营销所左右。过度反应可能会导致系统复杂性增加，反而引入新的安全漏洞。</blockquote>
+<blockquote>长期以来，密码学界认为在 2^n 阶域上的椭圆曲线加密（ECC）能提供 n/2 位的安全强度，即等同于 n/2 位密钥的 AES。然而最新传闻指出，实际安全级别可能仅为 n/3 位，这将大幅削弱现有加密体系。受影响的包括 Ed448（又称 Goldilocks 曲线）等主流曲线，其安全性可能从 224 位降至约 150 位。如果该理论得到证实，现有的加密选型标准将面临重大调整。文章探讨了这一变化对当前互联网安全协议的潜在冲击。</blockquote>
 
-<p>🏷️ cryptography, post-quantum, encryption, security</p>
+<p>🏷️ cryptography, ECC, security, mathematics</p>
+
+<hr>
+
+<h3>4. 后量子加密密钥大小的可视化对比</h3>
+
+<p><a href="https://www.johndcook.com/blog/2026/12/04/visualizing-post-quantum-key-sizes/">Visualizing post-quantum key sizes</a> — <strong>johndcook.com</strong> · 1 天前 · ⭐ 23/30</p>
+
+<blockquote>为了直观展示后量子加密（PQC）与传统加密算法在密钥长度上的巨大差异，作者通过 QR 码形式对比了 ML-KEM-768 与现有算法的密钥。实验显示，ML-KEM-768 的私钥体积远超传统密钥，甚至无法在标准尺寸的 QR 码中轻易容纳。这种视觉化对比揭示了未来向后量子标准迁移时，网络协议和存储系统将面临的数据负载挑战。文章强调了在硬件和软件层面为这些“大体积”密钥做准备的紧迫性。这种体积增长将直接影响 TLS 握手等网络交互的性能。</blockquote>
+
+<p>🏷️ post-quantum, cryptography, ML-KEM, QR code</p>
 
 <hr>
 
 <h2>🤖 AI / ML</h2>
 
-<h3>5. AI 数学能力并非依赖暴力破解</h3>
+<h3>5. GradScaler 崩溃：过滤后的 NaN 梯度如何变成 NaN 权重</h3>
 
-<p><a href="https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/">AI mathematics does not rely on brute force</a> — <strong>seangoedecke.com</strong> · 1 天前 · ⭐ 27/30</p>
+<p><a href="https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans">The GradScaler implosion: how filtered-out NaN gradients became NaN weights</a> — <strong>gilesthomas.com</strong> · 1 天前 · ⭐ 26/30</p>
 
-<blockquote>针对“AI 创意和数学推理仅靠暴力生成数百万候选项再筛选”的普遍误解，本文深入探讨了 AI 解决复杂数学问题的真实机制。像 OpenAI o1 这样的模型并非盲目尝试，而是通过复杂的搜索算法和启发式评估来有效缩小搜索空间。这种机制更接近于人类数学家的思维过程，即在逻辑树中进行有目的的探索，而非单纯依靠算力堆砌。AI 的进步本质上源于对搜索效率的优化和对数学结构的深层理解，而非简单的计算暴力。</blockquote>
+<blockquote>在使用 PyTorch 的自动混合精度（AMP）训练模型时，作者发现 GradScaler 并非总能如预期般过滤掉非有限梯度。尽管文档说明 GradScaler 会跳过包含 NaN 的权重更新，但在特定条件下，这些 NaN 梯度仍会导致权重变为 NaN。文章深入剖析了 GradScaler 的内部实现机制，揭示了梯度过滤失效的技术细节。这一发现挑战了开发者对 PyTorch AMP 工具链安全性的常规认知。作者通过实验复现了这一过程，并提出了相应的规避建议。</blockquote>
 
-<p>🏷️ AI, mathematics, reasoning</p>
-
-<hr>
-
-<h3>6. 加州法律赋予用户绕过客服聊天机器人的权利</h3>
-
-<p><a href="https://pluralistic.net/2026/12/05/thank-you-come-again/">Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)</a> — <strong>pluralistic.net</strong> · 1 小时前 · ⭐ 27/30</p>
-
-<blockquote>加利福尼亚州通过新法案，明确规定消费者在面对企业客服时有权绕过 AI 聊天机器人，直接要求人工服务。作者批评企业将 AI 客服作为降低成本、逃避责任的工具，往往导致用户在循环的自动回复中无法解决实际问题。文章指出，AI 在客服领域的滥用反映了企业对服务质量的漠视，而法律介入是保护消费者权益的必要手段。这一政策变动可能迫使科技公司重新评估自动化服务的边界，并提升人工支持的可获得性。</blockquote>
-
-<p>🏷️ AI, regulation, chatbot</p>
+<p>🏷️ PyTorch, deep learning, debugging, AMP</p>
 
 <hr>
 
-<h3>7. GradScaler 崩溃：被过滤的 NaN 梯度如何导致权重变为 NaN</h3>
+<h3>6. 加州人拥有绕过客服聊天机器人的法律权利</h3>
 
-<p><a href="https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans">The GradScaler implosion: how filtered-out NaN gradients became NaN weights</a> — <strong>gilesthomas.com</strong> · 21 小时前 · ⭐ 26/30</p>
+<p><a href="https://pluralistic.net/2026/12/05/thank-you-come-again/">Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)</a> — <strong>pluralistic.net</strong> · 1 天前 · ⭐ 23/30</p>
 
-<blockquote>在使用 PyTorch 的自动混合精度（AMP）训练模型时，作者发现 `GradScaler` 并非总能如预期般过滤掉非有限梯度。文章揭示了一个关键陷阱：当梯度包含 NaN 时，虽然 `GradScaler` 会跳过权重更新，但在某些特定配置或自定义优化器逻辑下，这些异常值仍可能污染模型权重。通过深入分析 PyTorch 源码，作者展示了梯度缩放与权重更新之间的交互漏洞。这一发现对于调试大规模模型训练中的不稳定性具有重要参考价值，并提供了相应的修复建议。开发者需要警惕在 `optimizer.step()` 之外可能发生的权重篡改。</blockquote>
+<blockquote>加利福尼亚州通过法律明确规定，消费者拥有绕过客服聊天机器人并直接联系人工客服的合法权利。文章批评了当前企业滥用 AI 客服来降低成本却牺牲服务质量的现状，认为 AI 往往被用在那些“不在乎工作是否做完”的场景。该法律旨在保护用户免受低效 AI 系统的困扰，确保在复杂问题上能获得人类的干预。此外，文中还穿插了关于社会心理学、政治动态及作者近期活动的简评。这一立法可能成为全球 AI 服务监管的先例。</blockquote>
 
-<p>🏷️ PyTorch, deep learning, AMP, debugging</p>
-
-<hr>
-
-<h3>8. 应用数字档案：AI 数据中心公司的资本运作</h3>
-
-<p><a href="https://www.wheresyoured.at/premium-the-applied-digital-files/">Premium: The Applied Digital Files</a> — <strong>wheresyoured.at</strong> · 1 天前 · ⭐ 24/30</p>
-
-<blockquote>数据中心托管公司 Applied Digital 在 2026 年采取了反常举动，将其核心的 AI 云计算业务剥离并更名为 ChronoScale。通过与 EKSO Bionics 的合并，该公司在资本市场上完成了一次复杂的架构重组，旨在隔离风险或优化估值。文章深入调查了这一决策背后的财务动机，指出在 AI 算力需求激增的背景下，基础设施供应商正面临严峻的资金压力和市场竞争。这种剥离行为可能预示着 AI 硬件租赁市场进入了整合与洗牌的新阶段。投资者和从业者应关注此类资本运作对算力供应稳定性的影响。</blockquote>
-
-<p>🏷️ AI infrastructure, data center, Applied Digital, business</p>
+<p>🏷️ AI regulation, chatbots, consumer rights</p>
 
 <hr>
 
-<h2>🛠 工具 / 开源</h2>
+<h3>7. OpenAI 将于 1 月底停用 ChatGPT Classic 应用，目前尚无理想替代方案</h3>
 
-<h3>9. 使用 Datasette Lite 在 WebAssembly 中运行 Datasette</h3>
+<p><a href="https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/">OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement</a> — <strong>daringfireball.net</strong> · 21 小时前 · ⭐ 19/30</p>
 
-<p><a href="https://simonwillison.net/2026/Dec/4/datasette-lite/">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</a> — <strong>simonwillison.net</strong> · 15 小时前 · ⭐ 24/30</p>
+<blockquote>OpenAI 官方宣布将于 2027 年 1 月 30 日正式关停 ChatGPT Classic 桌面应用，强制用户迁移至整合了聊天与工作标签的新版应用。虽然官方承诺用户的完整聊天记录将无缝迁移，但不少资深用户对新版界面的交互逻辑和功能布局表示不满。此次调整标志着 OpenAI 正在统一其产品线，试图将分散的功能模块整合进单一的 AI 工作空间。目前市场上的第三方客户端尚未能完全复刻 Classic 版的简洁体验，用户需在停用前适应新的工作流。</blockquote>
 
-<blockquote>Datasette Lite 利用 WebAssembly 和 Pyodide 技术，实现了将原本运行在服务器端的 Python Web 应用完全迁移到浏览器中运行。用户无需安装 Python 环境，即可直接在浏览器内进行数据探索、SQL 查询和可视化分析。该方案通过在客户端执行计算，极大地降低了数据工具的部署门槛和服务器成本。演示视频展示了其处理 2019 年相关数据集的高效性，证明了 Wasm 在复杂数据应用中的巨大潜力。这种“无服务器”的架构为数据分享和交互式文档提供了全新的可能性。</blockquote>
-
-<p>🏷️ WebAssembly, Python, SQLite</p>
-
-<hr>
-
-<h3>10. 在 Datasette 中创建表与数据录入（Datasette 降临节第 3 天）</h3>
-
-<p><a href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/">Creating tables and data entry in Datasette (Datasette Advent Day 3)</a> — <strong>simonwillison.net</strong> · 1 天前 · ⭐ 22/30</p>
-
-<blockquote>本教程演示了 Datasette 在数据管理方面的核心操作，包括创建新表、插入和更新记录以及修改现有表结构。视频详细讲解了如何配置外键关联和多对多关系，以构建复杂的数据模型。特别介绍了最新版本中新增的“标签列”（label column）设置功能，允许用户自定义表格中代表特定行的显示字段。通过这些功能，Datasette 从一个只读工具演变为支持完整数据生命周期管理的轻量级平台。用户现在可以直接在 Web 界面完成从建模到数据录入的全流程，无需编写 SQL 语句。</blockquote>
-
-<p>🏷️ Datasette, database, SQL</p>
-
-<hr>
-
-<h3>11. 包管理周报：2026年12月5日</h3>
-
-<p><a href="https://nesbitt.io/2026/12/05/this-week-in-package-management.html">This Week in Package Management: 5 December 2026</a> — <strong>nesbitt.io</strong> · 5 小时前 · ⭐ 21/30</p>
-
-<blockquote>本期周报汇总了全球包管理生态系统的最新动态，涵盖了主流包管理器的版本发布、安全预警及深度技术文章。内容重点关注了供应链安全领域的最新漏洞通报，以及针对依赖管理效率提升的技术方案。通过对 npm、PyPI 和 Cargo 等平台的更新梳理，为开发者提供了跨语言生态的宏观视角。文章还收录了关于如何优化私有包仓库管理和减少依赖膨胀的实践指南。对于关注软件物料清单（SBOM）和自动化更新工具的工程师来说，这是获取行业前沿信息的关键渠道。</blockquote>
-
-<p>🏷️ package management, software supply chain, devops</p>
-
-<hr>
-
-<h2>💡 观点 / 杂谈</h2>
-
-<h3>12. 黄仁勋在国会的听证周表现糟糕</h3>
-
-<p><a href="https://x.com/Acyn/status/2128521225047790006">Jensen Huang’s Week Before Congress Went Terribly</a> — <strong>daringfireball.net</strong> · 14 小时前 · ⭐ 24/30</p>
-
-<blockquote>英伟达 CEO 黄仁勋在参议院银行委员会的听证会上遭遇了严厉质询，焦点集中在政治关联与利益冲突上。参议员 Mark Warner 指出，现任总统及其家人、商务部长卢特尼克等人均是英伟达的重要投资者，这引发了公众对政策倾斜的质疑。听证会视频显示，黄仁勋在面对关于公司与政府高层关系的直接提问时表现得较为局促。这一事件凸显了英伟达在人工智能浪潮中作为核心算力供应商，已深陷地缘政治和国内政治的漩涡中心。英伟达的股价和市场地位正面临前所未有的监管审查压力。</blockquote>
-
-<p>🏷️ Nvidia, regulation, AI</p>
-
-<hr>
-
-<h3>13. Pluralistic：监管的快与慢（2026年12月4日）</h3>
-
-<p><a href="https://pluralistic.net/2026/12/04/quick-fixes/">Pluralistic: Regulating, fast and slow (04 Dec 2026)</a> — <strong>pluralistic.net</strong> · 1 天前 · ⭐ 21/30</p>
-
-<blockquote>Cory Doctorow 探讨了反垄断竞争与法律执行之间相辅相成的关系，提出了“快监管”与“慢监管”的协作模型。文章指出，强有力的竞争政策可以削弱巨头的游说能力，从而为更细致的行业监管扫清障碍。内容涵盖了从加密货币的本质到瑞士政府对文件共享的宽容态度等多个社会技术议题。作者强调，单纯依靠事后执法是不够的，必须通过改变市场结构来预防权力集中。这种结构性的视角为解决当前科技巨头垄断问题提供了新的治理思路。</blockquote>
-
-<p>🏷️ regulation, cryptography, competition, policy</p>
+<p>🏷️ ChatGPT, OpenAI, mobile app</p>
 
 <hr>
 
 <h2>⚙️ 工程</h2>
 
-<h3>14. Talk Python 播客：你好 Python 3.15，现在我们可以放心使用 3.11 了</h3>
+<h3>8. Talk Python 访谈：你好 Python 3.15，现在我们可以放心用 3.11 了</h3>
 
-<p><a href="https://simonwillison.net/2026/Dec/4/talk-python/">Talk Python: Hello Python 3.15, now we can use 3.11</a> — <strong>simonwillison.net</strong> · 15 小时前 · ⭐ 23/30</p>
+<p><a href="https://simonwillison.net/2026/Dec/4/talk-python/">Talk Python: Hello Python 3.15, now we can use 3.11</a> — <strong>simonwillison.net</strong> · 1 天前 · ⭐ 23/30</p>
 
-<blockquote>随着 Python 3.15 版本的推进，Python 社区的生态重心正在发生转移。Simon Willison 在播客中指出，3.11 版本目前已达到极高的稳定性和兼容性，是开发者从旧版本迁移的理想基准。对话深入探讨了 Datasette Lite 和 Datasette Agent 的最新进展，展示了如何利用 WebAssembly 在浏览器中运行复杂的数据工具。作者还分享了对 Python 五年支持周期及发布节奏的看法，强调了在追求新特性的同时保持生产环境稳健的重要性。通过对 Datasette 生态的剖析，揭示了现代 Python 在 AI 代理和轻量级数据分析中的应用潜力。</blockquote>
+<blockquote>Simon Willison 在 Talk Python 播客中探讨了 Python 生态的最新动态，包括即将到来的 Python 3.15 以及为何现在是迁移到 3.11 的理想时机。访谈涵盖了 Datasette Lite 和 Datasette Agent 等基于 WebAssembly 的数据工具开发经验。作者还分享了关于 PyTorch 依赖管理以及 AI 辅助编程如何改变开发流程的见解。内容重点关注 Python 在数据分析和 AI 代理领域的实际应用案例。此外，还讨论了 Python 核心开发与第三方库生态之间的平衡。</blockquote>
 
-<p>🏷️ Python, podcast, ecosystem</p>
-
-<hr>
-
-<h3>15. 趣味知识：HTML DOM 的 addEventListener 会丢弃重复的监听器</h3>
-
-<p><a href="https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/">Fun fact: HTML DOM addEventListener discards duplicates</a> — <strong>devblogs.microsoft.com/oldnewthing</strong> · 1 天前 · ⭐ 21/30</p>
-
-<blockquote>在 Web 开发中，如果对同一个 DOM 元素使用相同的参数多次调用 addEventListener 注册同一个监听函数，浏览器会自动忽略后续的重复请求。这一机制确保了即使代码逻辑中存在多次绑定，事件触发时该函数也只会执行一次。需要注意的是，如果捕获标志（capture flag）不同，则会被视为不同的监听器。这一特性有助于防止因重复绑定导致的内存泄漏或逻辑错误，但也可能让期望多次触发的开发者感到困惑。了解这一底层行为对于调试复杂的事件驱动程序至关重要。</blockquote>
-
-<p>🏷️ JavaScript, DOM, web development, addEventListener</p>
+<p>🏷️ Python, podcast, software development</p>
 
 <hr>
 
-<p><em>生成于 2026-12-05 15:27 | 扫描 81 源 → 获取 2465 篇 → 精选 15 篇</em></p>
+<h3>9. 使用 Datasette Lite 在 WebAssembly 中运行 Datasette</h3>
+
+<p><a href="https://simonwillison.net/2026/Dec/4/datasette-lite/">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</a> — <strong>simonwillison.net</strong> · 1 天前 · ⭐ 23/30</p>
+
+<blockquote>Datasette Lite 利用 WebAssembly 和 Pyodide 技术，实现了将原本运行在服务器端的 Python Web 应用完全迁移至浏览器运行。用户无需安装 Python 环境即可在本地浏览器中执行复杂的 SQL 查询和数据可视化。该工具展示了 WASM 在重塑数据工具分发方式方面的潜力，使得静态托管的数据集也能具备交互式分析能力。视频演示还结合了 2019 年的相关数据案例，展示了其在实际场景中的易用性。这种“无服务器”架构极大降低了数据分享和探索的门槛。</blockquote>
+
+<p>🏷️ WebAssembly, Python, SQLite</p>
+
+<hr>
+
+<h3>10. 诡异电路系列 #7：白炽灯增益控制</h3>
+
+<p><a href="https://blog.coredump.cx/p/cursed-circuits-7-incandescent-gain">Cursed circuits #7: incandescent gain control</a> — <strong>lcamtuf.substack.com</strong> · 1 天前 · ⭐ 19/30</p>
+
+<blockquote>深入探讨了一种利用白炽灯泡物理特性实现自动增益控制（AGC）的复古电子设计方案。文章详细解析了灯丝电阻随温度变化的非线性特征，以及如何将其作为压控电阻应用于音频压缩器和稳幅振荡器中。这种“诡异”的电路虽然在现代半导体面前显得效率低下，但在特定历史时期巧妙解决了信号失真和动态范围控制的难题。作者通过原理图演示了在光电耦合器普及之前，工程师如何利用基础物理元件实现复杂的模拟信号处理。</blockquote>
+
+<p>🏷️ hardware, electronics, circuits, analog</p>
+
+<hr>
+
+<h2>🛠 工具 / 开源</h2>
+
+<h3>11. Datasette Agent：用于分析 SQLite 数据的 AI 助手</h3>
+
+<p><a href="https://simonwillison.net/2026/Dec/5/datasette-agent/">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</a> — <strong>simonwillison.net</strong> · 15 小时前 · ⭐ 22/30</p>
+
+<blockquote>Datasette Agent 是一款专为 SQLite 数据库设计的 AI 助手，旨在通过自然语言交互简化数据探索流程。它深度集成了 Datasette Charts 插件，允许用户直接通过对话指令生成可视化图表，而无需手动编写复杂的 SQL 语句。该工具展示了 LLM 如何作为中间层，降低非技术用户进行深度数据分析的门槛。演示视频重点展示了 Agent 在理解数据模式和自动执行分析任务方面的智能化表现。这种集成方式预示了未来数据分析工具向对话式界面演进的方向。</blockquote>
+
+<p>🏷️ SQLite, AI assistant, data analysis</p>
+
+<hr>
+
+<h3>12. 包管理周报：2026年12月5日</h3>
+
+<p><a href="https://nesbitt.io/2026/12/05/this-week-in-package-management.html">This Week in Package Management: 5 December 2026</a> — <strong>nesbitt.io</strong> · 1 天前 · ⭐ 22/30</p>
+
+<blockquote>汇总了 2026 年 12 月第一周全球包管理领域的关键动态，涵盖了 npm、PyPI、Cargo 等主流生态系统的最新版本发布与安全公告。内容重点关注了供应链安全漏洞的修复进展，以及各语言包管理器在自动化依赖解析方面的改进。通过梳理本周的技术博客，揭示了元数据验证和包签名机制在现代开发工作流中的重要性。开发者可以从中快速获取各生态系统的兼容性变化及潜在的安全预警信息。</blockquote>
+
+<p>🏷️ package management, supply chain, devops</p>
+
+<hr>
+
+<h3>13. datasette-llm 0.2a0 发布：在 Datasette 中直接运行 LLM 命令</h3>
+
+<p><a href="https://simonwillison.net/2026/Dec/5/datasette-llm/">datasette-llm 0.2a0</a> — <strong>simonwillison.net</strong> · 16 小时前 · ⭐ 18/30</p>
+
+<blockquote>数据分析工具 Datasette 发布了插件 datasette-llm 的 0.2a0 预览版，进一步强化了与 LLM 命令行工具的集成。新版本引入了 `datasette llm` 子命令，允许用户直接在 Datasette 环境中配置 API 密钥并调用各种大语言模型。通过这一集成，开发者可以更方便地利用 AI 对数据库中的结构化数据进行处理、摘要或转换。该插件作为 Datasette Agent 的核心依赖，显著提升了本地数据与生成式 AI 结合的便捷性与自动化水平。</blockquote>
+
+<p>🏷️ LLM, Datasette, Python</p>
+
+<hr>
+
+<h2>💡 观点 / 杂谈</h2>
+
+<h3>14. 黄仁勋在国会听证会前的一周表现糟糕</h3>
+
+<p><a href="https://x.com/Acyn/status/2128521225047790006">Jensen Huang’s Week Before Congress Went Terribly</a> — <strong>daringfireball.net</strong> · 1 天前 · ⭐ 23/30</p>
+
+<blockquote>NVIDIA 首席执行官黄仁勋在参议院银行业委员会的听证会上遭遇了严厉质询。参议员 Mark Warner 重点询问了关于总统及其家族成员大规模投资 NVIDIA 股票的潜在利益冲突问题。听证会披露了黄仁勋与政府高层之间频繁的直接沟通记录，引发了公众对科技巨头与政治权力交织的关注。这段 76 秒的视频剪辑捕捉到了黄仁勋在面对政治敏感问题时的回应压力。这一事件凸显了 AI 芯片巨头在监管和政治博弈中所处的风口浪尖地位。</blockquote>
+
+<p>🏷️ Nvidia, AI policy, regulation</p>
+
+<hr>
+
+<h2>📝 其他</h2>
+
+<h3>15. 建筑物理周读清单：2026年12月5日</h3>
+
+<p><a href="https://www.construction-physics.com/p/reading-list-12052026">Reading List 12/05/2026</a> — <strong>construction-physics.com</strong> · 1 天前 · ⭐ 18/30</p>
+
+<blockquote>本期阅读清单聚焦于宏观基建与技术政策，涵盖了 BAAJA 法案正式生效对产业的影响以及美国人口增长放缓的社会学观察。文章重点分析了中国近期实施的机器人出口管制措施，以及台湾地区重返核能发电的能源战略转型。此外，还涉及了跨学科的工程技术讨论，旨在从物理和经济角度解读现代文明的构建逻辑。内容跨度从尖端自动化技术到基础能源政策，为读者提供了多元的行业洞察视角。</blockquote>
+
+<p>🏷️ robotics, energy, policy, economics</p>
+
+<hr>
+
+<p><em>生成于 2026-12-06 15:29 | 扫描 86 源 → 获取 2583 篇 → 精选 15 篇</em></p>
 <p><em>基于 <a href="https://refactoringenglish.com/tools/hn-popularity/">Hacker News Popularity Contest 2025</a> RSS 源列表，由 <a href="https://x.com/karpathy">Andrej Karpathy</a> 推荐</em></p>
   </div>
   <div class="footer">
-    <p>Generated on 2026-12-05 · Based on <a href="https://refactoringenglish.com/tools/hn-popularity/">HN Popularity Contest 2025</a></p>
+    <p>Generated on 2026-12-06 · Based on <a href="https://refactoringenglish.com/tools/hn-popularity/">HN Popularity Contest 2025</a></p>
   </div>
 </body>
 </html>
