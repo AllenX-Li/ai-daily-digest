@@ -47,47 +47,47 @@
   </div>
   <hr>
   <div class="content">
-<h1>📰 Dec 8, 2026</h1>
+<h1>📰 Dec 9, 2026</h1>
 
 <blockquote>来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15</blockquote>
 
 <h2>📝 今日看点</h2>
 
-<p>今日技术圈呈现出 AI 深度渗透与底层工程回归的双重趋势。一方面，AI 工具正从辅助逆向工程进化到重塑命令行体验，但也引发了行业对其财务逻辑透明度与 UI 同质化倾向的深刻反思。另一方面，树莓派 5 补齐休眠短板、Intel 8087 经典算法复盘等动态，显示出开发者对硬件底层性能与设计的持续钻研。此外，关于招聘官僚化阻碍人才引进与 API 设计陷阱的讨论，反映了工程界在管理效率与代码规范上的持续博弈。</p>
+<p>今日技术圈聚焦于安全防线与AI治理的深度博弈，微软发布史上第二大规模补丁，Anthropic则明确划定AI加密破解的红线以防范潜在攻击。AI领域在工具化落地的同时，正面临产出随机性与行业泡沫的冷思考，语音识别技术的本地化与轻量化趋势愈发明显。硬件方面，树莓派5补齐了长久以来的低功耗短板，标志着边缘计算设备向更成熟的能效管理迈进。</p>
 
 <hr>
 
 <h2>🏆 今日必读</h2>
 
-<p>🥇 <strong>树莓派 5 终于支持休眠功能了</strong></p>
+<p>🥇 <strong>微软修复 1300 多个漏洞，并警告 Exchange 零日漏洞风险</strong></p>
 
-<p><a href="https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/">The Raspberry Pi 5 can FINALLY go to sleep</a> — jeffgeerling.com · 21 小时前 · ⚙️ 工程</p>
+<p><a href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/">Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day</a> — krebsonsecurity.com · 19 小时前 · 🔒 安全</p>
 
-<blockquote>Raspberry Pi 5 及其搭载 BCM2712 芯片的系列设备（包括 Pi 500 和 CM5）正式迎来了“挂起到内存”（Suspend to RAM）功能的 Beta 测试。长期以来，Pi 5 仅支持功耗约 1.5W 的待机模式，而新功能允许系统进入真正的低功耗 S3 睡眠状态。该功能通过更新固件实现，解决了自发布以来用户对高待机功耗的诟病。目前该功能已集成在最新的树莓派内核中，为电池供电的嵌入式应用提供了大幅延长续航的可能性。这标志着树莓派在电源管理能力上终于向传统 PC 架构靠拢。</blockquote>
+<blockquote>微软在 12 月的“补丁星期二”发布了史上第二大规模的安全更新，修复了 Windows 及其相关软件中的 1300 多个安全漏洞。此次更新重点关注一个正被积极利用的 Outlook Web Access (OWA) 关键漏洞，攻击者可利用该漏洞读取或发送受影响 Exchange Server 邮箱的邮件。除了 Exchange 漏洞外，补丁还涵盖了多个远程代码执行和提权漏洞。目前该 Exchange 漏洞尚未完全修复，微软已发布预警并建议管理员采取缓解措施以防范潜在攻击。</blockquote>
 
-<p>💡 <strong>为什么值得读</strong>: 解决了树莓派 5 最大的功耗痛点，是嵌入式开发者和极客必看的重大功能更新。</p>
+<p>💡 <strong>为什么值得读</strong>: 了解微软史上规模第二大的补丁更新动态，特别是针对 Exchange 关键零日漏洞的紧急预警。</p>
 
-<p>🏷️ Raspberry Pi 5, Hardware, Linux, Power Management</p>
+<p>🏷️ Microsoft, Patch Tuesday, zero-day, vulnerability</p>
 
-<p>🥈 <strong>廉价 Altera USB Blaster 克隆版深度追踪：CPLD 位流究竟来自何处？</strong></p>
+<p>🥈 <strong>树莓派 5 终于支持休眠模式了</strong></p>
 
-<p><a href="https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/">Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?</a> — downtowndougbrown.com · 1 天前 · ⚙️ 工程</p>
+<p><a href="https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/">The Raspberry Pi 5 can FINALLY go to sleep</a> — jeffgeerling.com · 1 天前 · ⚙️ 工程</p>
 
-<blockquote>作者通过逆向工程深入调查了市面上廉价 Altera USB Blaster 克隆硬件中 CPLD 位流的来源。调查过程中利用大语言模型（LLM）辅助处理极其繁琐的代码切片和分析任务，显著提升了逆向效率。研究发现这些克隆产品的固件存在两处明显的 GPL 协议违规行为，揭示了廉价硬件生态中代码授权的混乱现状。文章详细记录了从硬件拆解到逻辑分析的完整过程，展示了 AI 工具在复杂底层逆向任务中的实战价值。最终结论指向了这些克隆版是对原始设计未经授权的修改与再分发。</blockquote>
+<blockquote>树莓派官方为搭载 BCM2712 芯片的 Pi 5、500 及计算模块 5 引入了“挂起到内存”（Suspend to RAM）功能。该功能目前处于测试阶段，解决了树莓派长期以来无法进入低功耗深度睡眠状态的痛点。通过将系统状态保存至 RAM 并关闭大部分硬件电源，用户可以在保持任务进度的同时显著降低待机功耗。这一更新对于电池供电的嵌入式项目和便携式设备具有里程碑意义，极大扩展了其应用场景。</blockquote>
 
-<p>💡 <strong>为什么值得读</strong>: 结合了硬核逆向工程与 AI 提效实战，同时揭露了廉价硬件供应链背后的开源合规问题。</p>
+<p>💡 <strong>为什么值得读</strong>: 树莓派用户期待已久的功能更新，显著提升了 Pi 5 在低功耗应用场景下的实用性。</p>
 
-<p>🏷️ reverse engineering, LLM, GPL, hardware</p>
+<p>🏷️ Raspberry Pi 5, hardware, Linux, power management</p>
 
-<p>🥉 <strong>支持推理模型、OpenAI 端点及 Datasette 集成的 LLM 命令行工具</strong></p>
+<p>🥉 <strong>每周更新 533：LifeStance 数据泄露事件</strong></p>
 
-<p><a href="https://simonwillison.net/2026/Dec/7/llm/">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</a> — simonwillison.net · 18 小时前 · 🛠 工具 / 开源</p>
+<p><a href="https://www.troyhunt.com/weekly-update-533/">Weekly Update 533: The LifeStance Breach</a> — troyhunt.com · 1 天前 · 🔒 安全</p>
 
-<blockquote>Simon Willison 介绍了其开源工具 LLM CLI 的年度重大更新，重点增加了对推理模型（如 OpenAI o1）的原生支持。该工具现在允许用户配置自定义的 OpenAI 兼容端点，极大扩展了可调用的模型范围。新版本强化了与 Datasette 数据生态的集成，支持直接在终端对数据库内容进行 AI 驱动的查询和处理。演示展示了如何利用推理模型处理复杂逻辑，并将输出直接转化为结构化数据。这一更新进一步巩固了该工具作为开发者本地 AI 工作流核心的地位。</blockquote>
+<blockquote>网络安全专家 Troy Hunt 讨论了 LifeStance Health 的数据泄露事件，该事件涉及大量敏感的医疗和个人信息。由于近期数据泄露事件频发，作者指出当前安全形势正变得异常严峻且复杂，细节更新速度已超过记录速度。文中还简要提及了他在维也纳的行程以及对近期多起突发安全事件的初步观察。这一更新反映了数据泄露规模和频率不断增加的行业趋势，提醒企业加强数据防护。</blockquote>
 
-<p>💡 <strong>为什么值得读</strong>: 了解如何通过命令行高效调用推理模型并与本地数据生态深度集成的最佳实践。</p>
+<p>💡 <strong>为什么值得读</strong>: 追踪最新的重大数据泄露事件，了解安全专家对当前网络安全环境恶化的看法。</p>
 
-<p>🏷️ LLM, CLI, OpenAI, Datasette</p>
+<p>🏷️ data breach, LifeStance, privacy, cybersecurity</p>
 
 <hr>
 
@@ -95,18 +95,18 @@
 
 <p>| 扫描源 | 抓取文章 | 时间范围 | 精选 |</p>
 <p>|:---:|:---:|:---:|:---:|</p>
-<p>| 81/92 | 2491 篇 → 35 篇 | 48h | <strong>15 篇</strong> |</p>
+<p>| 82/92 | 2513 篇 → 42 篇 | 48h | <strong>15 篇</strong> |</p>
 
 <h3>分类分布</h3>
 
 <p>```mermaid</p>
 <p>pie showData</p>
 <p>    title "文章分类分布"</p>
-<p>    "⚙️ 工程" : 5</p>
-<p>    "💡 观点 / 杂谈" : 4</p>
+<p>    "🔒 安全" : 4</p>
+<p>    "🤖 AI / ML" : 4</p>
 <p>    "🛠 工具 / 开源" : 3</p>
-<p>    "🤖 AI / ML" : 2</p>
-<p>    "🔒 安全" : 1</p>
+<p>    "💡 观点 / 杂谈" : 3</p>
+<p>    "⚙️ 工程" : 1</p>
 <p>```</p>
 
 <h3>高频关键词</h3>
@@ -114,124 +114,114 @@
 <p>```mermaid</p>
 <p>xychart-beta horizontal</p>
 <p>    title "高频关键词"</p>
-<p>    x-axis ["hardware", "llm", "reverse engineering", "datasette", "ai", "raspberry pi 5", "linux", "power management", "gpl", "cli", "openai", "hiring"]</p>
-<p>    y-axis "出现次数" 0 --&gt; 6</p>
-<p>    bar [4, 3, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1]</p>
+<p>    x-axis ["ai", "privacy", "stt", "cohere", "cryptography", "microsoft", "patch tuesday", "zero-day", "vulnerability", "raspberry pi 5", "hardware", "linux"]</p>
+<p>    y-axis "出现次数" 0 --&gt; 5</p>
+<p>    bar [3, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1]</p>
 <p>```</p>
 
 <p>&lt;details&gt;</p>
 <p>&lt;summary&gt;📈 纯文本关键词图（终端友好）&lt;/summary&gt;</p>
 
 <p>```</p>
-<p>hardware            │ ████████████████████ 4</p>
-<p>llm                 │ ███████████████░░░░░ 3</p>
-<p>reverse engineering │ ██████████░░░░░░░░░░ 2</p>
-<p>datasette           │ ██████████░░░░░░░░░░ 2</p>
-<p>ai                  │ ██████████░░░░░░░░░░ 2</p>
-<p>raspberry pi 5      │ █████░░░░░░░░░░░░░░░ 1</p>
-<p>linux               │ █████░░░░░░░░░░░░░░░ 1</p>
-<p>power management    │ █████░░░░░░░░░░░░░░░ 1</p>
-<p>gpl                 │ █████░░░░░░░░░░░░░░░ 1</p>
-<p>cli                 │ █████░░░░░░░░░░░░░░░ 1</p>
+<p>ai             │ ████████████████████ 3</p>
+<p>privacy        │ █████████████░░░░░░░ 2</p>
+<p>stt            │ █████████████░░░░░░░ 2</p>
+<p>cohere         │ █████████████░░░░░░░ 2</p>
+<p>cryptography   │ █████████████░░░░░░░ 2</p>
+<p>microsoft      │ ███████░░░░░░░░░░░░░ 1</p>
+<p>patch tuesday  │ ███████░░░░░░░░░░░░░ 1</p>
+<p>zero-day       │ ███████░░░░░░░░░░░░░ 1</p>
+<p>vulnerability  │ ███████░░░░░░░░░░░░░ 1</p>
+<p>raspberry pi 5 │ ███████░░░░░░░░░░░░░ 1</p>
 <p>```</p>
 
 <p>&lt;/details&gt;</p>
 
 <h3>🏷️ 话题标签</h3>
 
-<p><strong>hardware</strong>(4) · <strong>llm</strong>(3) · <strong>reverse engineering</strong>(2) · datasette(2) · ai(2) · raspberry pi 5(1) · linux(1) · power management(1) · gpl(1) · cli(1) · openai(1) · hiring(1) · software engineering(1) · management(1) · api design(1) · mutex(1) · concurrency(1) · windows(1) · cohere(1) · transcription(1)</p>
+<p><strong>ai</strong>(3) · <strong>privacy</strong>(2) · <strong>stt</strong>(2) · cohere(2) · cryptography(2) · microsoft(1) · patch tuesday(1) · zero-day(1) · vulnerability(1) · raspberry pi 5(1) · hardware(1) · linux(1) · power management(1) · data breach(1) · lifestance(1) · cybersecurity(1) · gacha(1) · future of work(1) · productivity(1) · web app(1)</p>
 
 <hr>
 
-<h2>⚙️ 工程</h2>
+<h2>🔒 安全</h2>
 
-<h3>1. 树莓派 5 终于支持休眠功能了</h3>
+<h3>1. 微软修复 1300 多个漏洞，并警告 Exchange 零日漏洞风险</h3>
 
-<p><a href="https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/">The Raspberry Pi 5 can FINALLY go to sleep</a> — <strong>jeffgeerling.com</strong> · 21 小时前 · ⭐ 27/30</p>
+<p><a href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/">Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day</a> — <strong>krebsonsecurity.com</strong> · 19 小时前 · ⭐ 28/30</p>
 
-<blockquote>Raspberry Pi 5 及其搭载 BCM2712 芯片的系列设备（包括 Pi 500 和 CM5）正式迎来了“挂起到内存”（Suspend to RAM）功能的 Beta 测试。长期以来，Pi 5 仅支持功耗约 1.5W 的待机模式，而新功能允许系统进入真正的低功耗 S3 睡眠状态。该功能通过更新固件实现，解决了自发布以来用户对高待机功耗的诟病。目前该功能已集成在最新的树莓派内核中，为电池供电的嵌入式应用提供了大幅延长续航的可能性。这标志着树莓派在电源管理能力上终于向传统 PC 架构靠拢。</blockquote>
+<blockquote>微软在 12 月的“补丁星期二”发布了史上第二大规模的安全更新，修复了 Windows 及其相关软件中的 1300 多个安全漏洞。此次更新重点关注一个正被积极利用的 Outlook Web Access (OWA) 关键漏洞，攻击者可利用该漏洞读取或发送受影响 Exchange Server 邮箱的邮件。除了 Exchange 漏洞外，补丁还涵盖了多个远程代码执行和提权漏洞。目前该 Exchange 漏洞尚未完全修复，微软已发布预警并建议管理员采取缓解措施以防范潜在攻击。</blockquote>
 
-<p>🏷️ Raspberry Pi 5, Hardware, Linux, Power Management</p>
-
-<hr>
-
-<h3>2. 廉价 Altera USB Blaster 克隆版深度追踪：CPLD 位流究竟来自何处？</h3>
-
-<p><a href="https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/">Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?</a> — <strong>downtowndougbrown.com</strong> · 1 天前 · ⭐ 26/30</p>
-
-<blockquote>作者通过逆向工程深入调查了市面上廉价 Altera USB Blaster 克隆硬件中 CPLD 位流的来源。调查过程中利用大语言模型（LLM）辅助处理极其繁琐的代码切片和分析任务，显著提升了逆向效率。研究发现这些克隆产品的固件存在两处明显的 GPL 协议违规行为，揭示了廉价硬件生态中代码授权的混乱现状。文章详细记录了从硬件拆解到逻辑分析的完整过程，展示了 AI 工具在复杂底层逆向任务中的实战价值。最终结论指向了这些克隆版是对原始设计未经授权的修改与再分发。</blockquote>
-
-<p>🏷️ reverse engineering, LLM, GPL, hardware</p>
+<p>🏷️ Microsoft, Patch Tuesday, zero-day, vulnerability</p>
 
 <hr>
 
-<h3>3. API 设计笔记：避免互斥锁陷阱</h3>
+<h3>2. 每周更新 533：LifeStance 数据泄露事件</h3>
 
-<p><a href="https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/">API design note: Avoiding the mutex trap</a> — <strong>devblogs.microsoft.com/oldnewthing</strong> · 1 天前 · ⭐ 24/30</p>
+<p><a href="https://www.troyhunt.com/weekly-update-533/">Weekly Update 533: The LifeStance Breach</a> — <strong>troyhunt.com</strong> · 1 天前 · ⭐ 27/30</p>
 
-<blockquote>微软技术专家 Raymond Chen 探讨了 API 设计中应遵循的“避免互斥锁陷阱”原则，即不要向无法采取行动的对象暴露关键同步信息。文章警告开发者不要在 API 接口中暴露内部锁状态，或强制调用者承担管理复杂同步逻辑的责任。这种设计失误往往会导致死锁、竞态条件以及难以调试的并发 Bug。正确的做法是封装所有同步细节，确保 API 调用在语义上是原子且线程安全的。通过简化接口的并发契约，可以显著提升系统的健壮性和易用性。</blockquote>
+<blockquote>网络安全专家 Troy Hunt 讨论了 LifeStance Health 的数据泄露事件，该事件涉及大量敏感的医疗和个人信息。由于近期数据泄露事件频发，作者指出当前安全形势正变得异常严峻且复杂，细节更新速度已超过记录速度。文中还简要提及了他在维也纳的行程以及对近期多起突发安全事件的初步观察。这一更新反映了数据泄露规模和频率不断增加的行业趋势，提醒企业加强数据防护。</blockquote>
 
-<p>🏷️ API design, mutex, concurrency, Windows</p>
-
-<hr>
-
-<h3>4. Intel 8087 芯片内部探秘：对数算法实现</h3>
-
-<p><a href="http://www.righto.com/feeds/7191598916619618870/comments/default">Inside the Intel 8087 chip: logarithm algorithms</a> — <strong>righto.com</strong> · 26 分钟前 · ⭐ 23/30</p>
-
-<blockquote>文章深入剖析了 1980 年发布的 Intel 8087 浮点协处理器的内部硬件构造，重点解析了其对数指令的实现逻辑。作为 8086 的搭档，8087 在当年能将浮点运算速度提升 100 倍，而对数指令是其最复杂且执行最慢的操作。研究揭示了该芯片如何利用微代码和类似于 CORDIC 的迭代算法，在极有限的晶体管资源下实现高精度数学运算。这是对早期半导体设计艺术的一次硬核回顾，展示了硬件底层优化数学函数的极致技巧。通过对电路图的逆向分析，读者可以理解现代计算基石的起源。</blockquote>
-
-<p>🏷️ Intel 8087, hardware, algorithms, reverse engineering</p>
+<p>🏷️ data breach, LifeStance, privacy, cybersecurity</p>
 
 <hr>
 
-<h3>5. Datasette Apps：在 Datasette 中构建自定义 HTML+JS 应用</h3>
+<h3>3. 引用 Anthropic：禁止使用 Claude 进行密码分析</h3>
 
-<p><a href="https://simonwillison.net/2026/Dec/6/datasette-apps/">Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)</a> — <strong>simonwillison.net</strong> · 1 天前 · ⭐ 22/30</p>
+<p><a href="https://simonwillison.net/2026/Dec/8/anthropic/">Quoting Anthropic</a> — <strong>simonwillison.net</strong> · 1 天前 · ⭐ 24/30</p>
 
-<blockquote>Datasette Apps 允许开发者在 Datasette 环境内直接构建自定义的 HTML 和 JavaScript 应用程序。这些应用运行在安全的沙箱中，能够受控地访问附加数据库并执行 SQL 查询，从而实现高度定制的数据可视化。演示中展示了如何针对 iNaturalist 的数据快速搭建一个交互式仪表盘，无需配置复杂的后端环境。这一功能极大地扩展了 Datasette 的边界，使其从单纯的数据查看工具转型为轻量级的数据应用平台。它为快速原型开发和内部数据工具构建提供了极简路径。</blockquote>
+<blockquote>Anthropic 更新了其使用政策（AUP），明确禁止用户利用 Claude 模型开发或改进破解主流加密算法的方法。该禁令涵盖了尝试解决加密安全性所依赖的数学难题，旨在防止 AI 被用于网络攻击或破坏全球通信安全。这是 AI 厂商在网络安全防护（Cyber Safeguards）方面采取的最新合规措施。此举反映了业界对于 LLM 可能被滥用于密码学攻击的深度担忧，体现了负责任的 AI 开发原则。</blockquote>
 
-<p>🏷️ Datasette, Web Development, JavaScript, Data App</p>
-
-<hr>
-
-<h2>💡 观点 / 杂谈</h2>
-
-<h3>6. 我们仍在努力招聘软件工程师</h3>
-
-<p><a href="https://idiallo.com/blog/we-are-still-hiring-software-engineers">We Are Still Trying to Hire Software Engineers</a> — <strong>idiallo.com</strong> · 1 天前 · ⭐ 24/30</p>
-
-<blockquote>尽管业界盛传 AI 将取代初级开发人员，但现实中企业依然面临严重的软件工程师招聘难题。作者指出招聘障碍并非源于人才短缺或 AI 替代，而是源于开发者与决策者之间隔着的五层官僚管理架构。这种层级结构导致招聘需求在传递中被扭曲，真正有能力的开发者往往被僵化的筛选流程排除在外。文章反驳了“AI 已能胜任高级开发工作”的观点，强调了人类工程师在处理复杂业务逻辑和系统架构中的不可替代性。核心观点认为，招聘难是管理体制的失效，而非技术手段的进化。</blockquote>
-
-<p>🏷️ hiring, software engineering, AI, management</p>
+<p>🏷️ Anthropic, AI safety, cryptography, policy</p>
 
 <hr>
 
-<h3>7. 硅谷大阴谋：审视 AI 产业的财务逻辑</h3>
+<h3>4. Keygen 宣布支持后量子签名算法</h3>
 
-<p><a href="https://www.wheresyoured.at/the-great-siliconspiracy/">The Great SiliConspiracy</a> — <strong>wheresyoured.at</strong> · 21 分钟前 · ⭐ 23/30</p>
+<p><a href="https://keygen.sh/blog/announcing-post-quantum-signatures/">Announcing post-quantum signatures</a> — <strong>keygen.sh</strong> · 1 天前 · ⭐ 24/30</p>
 
-<blockquote>文章深入探讨了硅谷围绕 AI 产业构建的财务叙事，质疑当前 AI 热潮背后的资金循环逻辑。作者分析了大型科技公司如何通过复杂的投资与支出闭环，维持 AI 估值的高企并制造繁荣假象。文章指出，这种“硅谷阴谋”可能掩盖了 AI 实际盈利能力的不足以及基础设施投入的过度扩张。通过对财务数据的拆解，作者提醒投资者警惕可能存在的行业泡沫和不可持续的增长模式。核心观点认为，当前的 AI 繁荣在很大程度上依赖于资本市场的自我强化而非实际业务产出。</blockquote>
+<blockquote>软件许可平台 Keygen 正式宣布支持 NIST 标准化的后量子签名算法 ML-DSA-87（原 Dilithium）。该方案与现有的 ECDSA P-384 算法并行运行，旨在满足美国国家安全局（NSA）制定的 CNSA 2.0 合规性要求。随着量子计算对传统非对称加密构成潜在威胁，ML-DSA 提供了抗量子攻击的数字签名能力。开发者现在可以通过更新 SDK，在软件分发和许可验证流程中实现向后量子加密技术的平滑过渡。</blockquote>
 
-<p>🏷️ AI, finance, Silicon Valley, tech industry</p>
-
-<hr>
-
-<h3>8. 大厂文化中的“持续积极主义”</h3>
-
-<p><a href="https://seangoedecke.com/relentless-positivity-in-big-tech-companies/">Relentless positivity in big tech companies</a> — <strong>seangoedecke.com</strong> · 1 天前 · ⭐ 22/30</p>
-
-<blockquote>在大厂环境中，“持续积极”不仅是社交礼仪，更是一种核心的政治策略和生存防御机制。在高度竞争的职场中，表达负面情绪或直接批评往往被视为缺乏领导力或团队协作能力的信号。员工需要建立一种“积极反射”，在面对项目失败或组织混乱时，通过重新定义问题（Reframing）来展示韧性。这种文化虽然能维持表面和谐，但也可能导致真实问题的掩盖和员工的心理异化。掌握这种积极的表达技巧，已成为职场晋升和避免冲突的必备技能。</blockquote>
-
-<p>🏷️ Big Tech, Corporate Culture, Career Advice, Soft Skills</p>
+<p>🏷️ Cryptography, PQC, ML-DSA, NIST</p>
 
 <hr>
 
-<h3>9. 谁在为你的 AI 助手的观点买单？</h3>
+<h2>🤖 AI / ML</h2>
 
-<p><a href="https://simone.org/seeding/">Who Paid for Your Assistant's Opinion?</a> — <strong>simone.org</strong> · 4 小时前 · ⭐ 21/30</p>
+<h3>5. AI 正在让你的工作变成一场“抽卡游戏”</h3>
 
-<blockquote>随着 AI 助手深度介入日常生活，广告与宣传技术正悄然融入机器生成的建议中。传统的广告位正演变为 AI 的“观点植入”，使得用户难以分辨哪些是客观推荐，哪些是品牌方的付费渗透。这种模式将消费决策与信息获取流程合二为一，极大地增强了操纵用户行为的隐蔽性。作者警示，当机器的“意见”成为商品，用户将面临前所未有的认知主权挑战。这种“隐形营销”正在重塑互联网的商业底层逻辑。</blockquote>
+<p><a href="https://anildash.com/2026/12/09/ai-makes-your-job-a-gacha-game/">AI Makes Your Job a Gacha Game</a> — <strong>anildash.com</strong> · 20 小时前 · ⭐ 26/30</p>
+
+<blockquote>文章将生成式 AI 在工作中的应用类比为电子游戏中的“抽卡”（Gacha）机制，即结果具有高度的不确定性和随机性。作者认为，依赖 AI 完成任务就像在购买随机掉落的“战利品箱”，用户必须不断投入时间来筛选可用的输出。这种模式改变了传统工作的确定性流程，将专业技能竞争转化为了概率博弈。最终，这种“抽卡化”可能导致工作质量的不可控和职业成就感的缺失，甚至重塑职场评价体系。</blockquote>
+
+<p>🏷️ AI, gacha, future of work, productivity</p>
+
+<hr>
+
+<h3>6. 使用 Cohere Transcribe 2 构建实时语音转文字 Web 应用</h3>
+
+<p><a href="https://simonwillison.net/2026/Dec/7/transcribe-2/">A web app for running live transcription through Cohere Transcribe 2</a> — <strong>simonwillison.net</strong> · 1 天前 · ⭐ 25/30</p>
+
+<blockquote>Cohere 发布了采用 Apache 2.0 协议的 Transcribe 2 系列语音识别模型，包含全量版和 Nano 轻量版。作者利用 Claude Opus 5.5 辅助开发了一个 Web 应用，成功将这些模型升级为支持实时流式转录的工具。Transcribe 2 在 Hugging Face 的 OpenASR 排行榜上表现优异，展现了极高的识别准确度。该方案证明了结合先进 LLM 辅助编程可以快速构建高性能的音频处理应用，降低了实时语音技术的开发门槛。</blockquote>
+
+<p>🏷️ STT, Cohere, web app, Claude</p>
+
+<hr>
+
+<h3>7. Earshot：完全运行在本地的语音转文字工具</h3>
+
+<p><a href="https://simonwillison.net/2026/Dec/8/earshot/">Earshot: speech to text that stays on your device</a> — <strong>simonwillison.net</strong> · 21 小时前 · ⭐ 24/30</p>
+
+<blockquote>Earshot 是一款利用 WebAssembly 技术在浏览器中运行 Cohere Transcribe 2 Nano 模型的开源工具，实现了完全本地化的语音转文字。尽管 Nano 模型体积达 933MB，但通过优化加载流程，它成功打破了浏览器运行大型 AI 模型的性能瓶颈。该项目由 Robert Wittams 在 Claude Opus 5.5 的协助下完成，强调了隐私保护和无需服务器的离线处理能力。这标志着高性能语音识别正从云端转向边缘侧和客户端，为隐私敏感型应用提供了新方案。</blockquote>
+
+<p>🏷️ STT, local AI, Cohere, privacy</p>
+
+<hr>
+
+<h3>8. 谁在为你的 AI 助手的观点买单？</h3>
+
+<p><a href="https://simone.org/seeding/">Who Paid for Your Assistant's Opinion?</a> — <strong>simone.org</strong> · 1 天前 · ⭐ 23/30</p>
+
+<blockquote>AI 助手提供的建议正逐渐演变为一种极其隐蔽的广告与宣传媒介，模糊了客观信息与商业推广的界限。文章指出，当下的技术架构正在将“信息获取”与“交易结账”直接合并，使得机器人的意见极易被背后的出资者左右。这种“播种”式的操控技术利用了用户对 AI 的信任，将传统的营销手段转化为算法驱动的认知偏见。作者警示，如果缺乏透明度，AI 助手可能成为历史上最高效的洗脑工具。</blockquote>
 
 <p>🏷️ AI assistant, advertising, ethics, propaganda</p>
 
@@ -239,75 +229,85 @@
 
 <h2>🛠 工具 / 开源</h2>
 
+<h3>9. Helmet.js v9 正式发布</h3>
+
+<p><a href="https://evanhahn.com/helmet-9/">Announcing Helmet v9</a> — <strong>evanhahn.com</strong> · 1 天前 · ⭐ 25/30</p>
+
+<blockquote>著名的 Node.js 安全中间件 Helmet.js 发布了 v9 大版本更新，旨在通过设置 HTTP 响应头来增强 Web 应用安全性。此版本包含多项破坏性变更，主要包括停止对旧版 Node.js 的支持以及收紧对无效或异常输入的处理逻辑。开发者需要检查其配置以确保兼容性，特别是针对自定义头部设置的部分。尽管有重大版本号跳跃，但作者预计大多数用户的迁移过程将相对平滑，不会造成大规模中断。</blockquote>
+
+<p>🏷️ Node.js, security, Helmet.js, HTTP-headers</p>
+
+<hr>
+
 <h3>10. 支持推理模型、OpenAI 端点及 Datasette 集成的 LLM 命令行工具</h3>
 
-<p><a href="https://simonwillison.net/2026/Dec/7/llm/">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</a> — <strong>simonwillison.net</strong> · 18 小时前 · ⭐ 24/30</p>
+<p><a href="https://simonwillison.net/2026/Dec/7/llm/">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</a> — <strong>simonwillison.net</strong> · 1 天前 · ⭐ 24/30</p>
 
-<blockquote>Simon Willison 介绍了其开源工具 LLM CLI 的年度重大更新，重点增加了对推理模型（如 OpenAI o1）的原生支持。该工具现在允许用户配置自定义的 OpenAI 兼容端点，极大扩展了可调用的模型范围。新版本强化了与 Datasette 数据生态的集成，支持直接在终端对数据库内容进行 AI 驱动的查询和处理。演示展示了如何利用推理模型处理复杂逻辑，并将输出直接转化为结构化数据。这一更新进一步巩固了该工具作为开发者本地 AI 工作流核心的地位。</blockquote>
+<blockquote>作者展示了其 LLM 命令行工具在今年引入的两项重大功能更新：支持推理模型（Reasoning Models）和增强的 OpenAI 兼容端点集成。该工具现在可以更无缝地与 Datasette 生态系统结合，允许用户通过命令行对本地数据进行复杂的 AI 分析。演示视频详细介绍了如何配置不同的模型后端以及如何利用推理能力处理复杂任务。这一更新极大提升了开发者在终端环境中使用多种大模型的灵活性和效率，强化了本地数据的智能化处理能力。</blockquote>
 
 <p>🏷️ LLM, CLI, OpenAI, Datasette</p>
 
 <hr>
 
-<h3>11. 2026 年度 App Store 奖项揭晓：Not Boring Camera 荣获年度 iPhone 应用</h3>
+<h3>11. dbshare.town：通过 AT 协议与 Bluesky 发布 SQLite 数据库</h3>
 
-<p><a href="https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/">Winners of the 2026 App Store Awards — Including Not Boring Camera as iPhone App of the Year</a> — <strong>daringfireball.net</strong> · 1 天前 · ⭐ 22/30</p>
+<p><a href="https://simonwillison.net/2026/Dec/9/dbshare-town/">dbshare.town publishes SQLite databases via AT Protocol and Bluesky</a> — <strong>simonwillison.net</strong> · 16 小时前 · ⭐ 22/30</p>
 
-<blockquote>苹果揭晓了 2026 年度 App Store 奖项，展示了其生态系统中开发者在跨平台应用上的创新。Not Boring Camera 凭借其色彩鲜艳的设计和趣味特效，结合 Siri AI 实现的语音控制拍摄功能，夺得年度 iPhone 应用桂冠。iPad 平台的年度应用 Mockup 则通过简化设计流程，让普通用户也能轻松构建应用和网站原型。这些获奖作品反映了 AI 深度集成与极简设计美学在当前移动应用开发中的主导地位。苹果通过这些奖项强调了技术与创意结合在提升用户体验中的核心价值。</blockquote>
+<blockquote>开发者 Alex Garcia 推出了 dbshare.town 平台，利用 Bluesky 的 AT 协议实现 SQLite 数据库的分布式共享。该项目证明了 AT 协议底层的个人数据服务器（PDS）不仅能处理社交媒体内容，还能作为通用文件托管机制支持实验性数据格式。用户可以通过该平台发布、发现并直接在浏览器中查询结构化数据集。这种尝试拓展了去中心化社交网络的边界，将其转化为一种新型的开放数据基础设施。</blockquote>
 
-<p>🏷️ Apple, App Store, mobile apps, iOS</p>
-
-<hr>
-
-<h3>12. 硬件评测：Smart Clock Pro Ultra —— 极具性价比的微型 WiFi 显示器</h3>
-
-<p><a href="https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/">Gadget Review: Smart Clock Pro Ultra - Mini WiFi Display ★★★★⯪</a> — <strong>shkspr.mobi</strong> · 1 天前 · ⭐ 20/30</p>
-
-<blockquote>这款在 AliExpress 上售价不足 5 英镑（约合人民币 45 元）的微型 WiFi 显示器，凭借极高的可玩性和低廉的价格成为极客新宠。设备采用 USB-C 供电，支持 WiFi 连接，且具备良好的可编程性（Hackable），适合作为桌面副屏或 IoT 监控终端。评测指出，尽管品牌来源不明且价格随算法波动，但其硬件素质足以支撑各类 DIY 项目。对于寻找廉价嵌入式显示方案的开发者来说，这是一个极具性价比的实验平台。作者甚至以 3 英镑的极低价格购入，展示了此类廉价电子产品的市场现状。</blockquote>
-
-<p>🏷️ hardware, IoT, hacking, AliExpress</p>
+<p>🏷️ SQLite, AT Protocol, Bluesky, decentralized</p>
 
 <hr>
 
-<h2>🤖 AI / ML</h2>
+<h2>💡 观点 / 杂谈</h2>
 
-<h3>13. 基于 Cohere Transcribe 2 的实时语音转录 Web 应用</h3>
+<h3>12. 硅谷大阴谋</h3>
 
-<p><a href="https://simonwillison.net/2026/Dec/7/transcribe-2/">A web app for running live transcription through Cohere Transcribe 2</a> — <strong>simonwillison.net</strong> · 20 小时前 · ⭐ 23/30</p>
+<p><a href="https://www.wheresyoured.at/the-great-siliconspiracy/">The Great SiliConspiracy</a> — <strong>wheresyoured.at</strong> · 1 天前 · ⭐ 25/30</p>
 
-<blockquote>Cohere 发布了全新的 Transcribe 2 系列语音转文本模型，包含全尺寸和 Nano 两个版本，并采用 Apache 2.0 开源协议。这些模型在 Hugging Face OpenASR 排行榜上表现优异，具备极高的识别准确度。作者利用 Claude Opus 5.5 辅助开发了一个 Web 应用，实现了对该模型的实时流式转录支持。该应用展示了如何处理 WebSocket 音频流并将其转化为即时文本反馈。这一方案证明了高性能开源语音模型在低延迟交互场景下的实用价值和易开发性。</blockquote>
+<blockquote>本文深入探讨了硅谷 AI 产业背后的财务逻辑与潜在的泡沫风险。作者通过分析 AI 巨头的融资结构和支出模式，质疑了当前 AI 繁荣的可持续性。文章指出，许多所谓的“技术突破”实际上是建立在巨额资本投入和复杂的财务关联之上的，类似于一种循环注资。这种深度剖析旨在揭示 AI 热潮中被忽视的经济真相与潜在的系统性风险，呼吁投资者保持理性。</blockquote>
 
-<p>🏷️ Cohere, Transcription, Speech-to-Text, Web App</p>
-
-<hr>
-
-<h3>14. LLM UI 异味及其规避方法</h3>
-
-<p><a href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/">LLM UI Smells &amp; How to Avoid Them</a> — <strong>simonwillison.net</strong> · 1 天前 · ⭐ 23/30</p>
-
-<blockquote>随着开发者越来越多地使用 Claude 等 AI 工具辅助 UI 设计，生成式界面开始出现明显的“UI 异味”（UI Smells）。这些特征包括过度一致的卡片式布局、特定的配色偏好以及缺乏品牌个性的组件堆砌，类似于 AI 生成文本中的陈词滥调。文章总结了这些常见的视觉模式，并提出了识别这些“AI 痕迹”的方法。作者建议通过更具创意的提示词工程和人工审美干预来打破 AI 的设计惯性。目标是确保产品界面在享受 AI 提效的同时，依然保持独特的品牌感和用户体验。</blockquote>
-
-<p>🏷️ LLM, UI/UX, AI Writing, Product Design</p>
+<p>🏷️ AI, Silicon-Valley, finance, tech-industry</p>
 
 <hr>
 
-<h2>🔒 安全</h2>
+<h3>13. 2027 年的公有领域将迎来“巨兽”级爆发</h3>
 
-<h3>15. 每周更新 533：LifeStance 数据泄露事件</h3>
+<p><a href="https://pluralistic.net/2026/12/09/drac-frank-jek/">Pluralistic: 2027's public domain is a MONSTER (09 Dec 2026)</a> — <strong>pluralistic.net</strong> · 10 小时前 · ⭐ 24/30</p>
 
-<p><a href="https://www.troyhunt.com/weekly-update-533/">Weekly Update 533: The LifeStance Breach</a> — <strong>troyhunt.com</strong> · 10 小时前 · ⭐ 22/30</p>
+<blockquote>2027 年将迎来公有领域作品的爆发式增长，届时 1931 年创作的大量经典文学与电影版权将正式到期。文章深入探讨了版权法如何通过不断延期剥夺公众对文化遗产的使用权，并重点列举了《德古拉》、《科学怪人》等标志性 IP 的版权演变现状。内容还横跨了聊天机器人玩具监视儿童、贸易秘密与疫苗豁免权的冲突、以及企业犯罪的委婉语等多个社会技术议题。作者强调，公有领域的回归是文化再创作的基石，呼吁公众警惕版权扩张对公共利益的长期侵害。</blockquote>
 
-<blockquote>网络安全专家 Troy Hunt 在本周更新中重点分析了 LifeStance 健康平台的重大数据泄露事件。近期数据泄露事件频发且节奏加快，LifeStance 事件涉及敏感的医疗与个人隐私数据，再次引发了对医疗行业安全防护能力的担忧。文章指出，随着数据泄露规模的扩大，追踪和处理这些事件的复杂性正呈指数级增长。作者强调，在数据泄露常态化的今天，企业对敏感信息的脱敏处理和访问控制已成为生存底线。此外，文中还提及了近期安全领域其他突发的混乱状况。</blockquote>
-
-<p>🏷️ data breach, cybersecurity, privacy</p>
+<p>🏷️ Copyright, Public Domain, Internet Policy, Digital Rights</p>
 
 <hr>
 
-<p><em>生成于 2026-12-08 18:00 | 扫描 81 源 → 获取 2491 篇 → 精选 15 篇</em></p>
+<h3>14. 苹果的“缩水”危机与 AI 整合战略</h3>
+
+<p><a href="https://daringfireball.net/2026/12/britches_resizing">★ Britches Resizing</a> — <strong>daringfireball.net</strong> · 17 小时前 · ⭐ 22/30</p>
+
+<blockquote>针对“苹果在 AI 竞争中面临生存危机”的流行观点，John Gruber 提出了反驳，分析了苹果将 AI 技术集成到现有操作系统中的战略逻辑。文章指出，尽管 OpenAI、Google 和 Meta 等巨头在模型层领先，但它们最终仍需在苹果的 App 生态和接口之上构建服务。苹果通过在系统底层嵌入 Siri 增强功能和 AI 框架，实际上是在巩固其作为平台方的控制权。作者认为，这种“分层集成”而非颠覆式重构，才是苹果应对 AI 浪潮的稳健路径。</blockquote>
+
+<p>🏷️ Apple, AI, Siri, Strategy</p>
+
+<hr>
+
+<h2>⚙️ 工程</h2>
+
+<h3>15. 树莓派 5 终于支持休眠模式了</h3>
+
+<p><a href="https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/">The Raspberry Pi 5 can FINALLY go to sleep</a> — <strong>jeffgeerling.com</strong> · 1 天前 · ⭐ 27/30</p>
+
+<blockquote>树莓派官方为搭载 BCM2712 芯片的 Pi 5、500 及计算模块 5 引入了“挂起到内存”（Suspend to RAM）功能。该功能目前处于测试阶段，解决了树莓派长期以来无法进入低功耗深度睡眠状态的痛点。通过将系统状态保存至 RAM 并关闭大部分硬件电源，用户可以在保持任务进度的同时显著降低待机功耗。这一更新对于电池供电的嵌入式项目和便携式设备具有里程碑意义，极大扩展了其应用场景。</blockquote>
+
+<p>🏷️ Raspberry Pi 5, hardware, Linux, power management</p>
+
+<hr>
+
+<p><em>生成于 2026-12-09 20:27 | 扫描 82 源 → 获取 2513 篇 → 精选 15 篇</em></p>
 <p><em>基于 <a href="https://refactoringenglish.com/tools/hn-popularity/">Hacker News Popularity Contest 2025</a> RSS 源列表，由 <a href="https://x.com/karpathy">Andrej Karpathy</a> 推荐</em></p>
   </div>
   <div class="footer">
-    <p>Generated on 2026-12-08 · Based on <a href="https://refactoringenglish.com/tools/hn-popularity/">HN Popularity Contest 2025</a></p>
+    <p>Generated on 2026-12-09 · Based on <a href="https://refactoringenglish.com/tools/hn-popularity/">HN Popularity Contest 2025</a></p>
   </div>
 </body>
 </html>
